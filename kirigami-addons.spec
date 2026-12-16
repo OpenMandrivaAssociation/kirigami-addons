@@ -2,7 +2,7 @@
 #define git 20230821
 
 Name:		kirigami-addons
-Version:	1.16.1
+Version:	1.16.2
 Release:	1
 Summary:	Add-on widgets for the Kirigami library
 %if 0%{?git:1}
